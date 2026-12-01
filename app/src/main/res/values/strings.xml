@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">AdnWebRec</string>
+    <string name="brand_short">AdnWR</string>
+
+    <!-- Browser Top Bar -->
+    <string name="cd_back">Kembali</string>
+    <string name="cd_forward">Maju</string>
+    <string name="cd_refresh">Muat ulang</string>
+    <string name="cd_stop_loading">Hentikan pemuatan</string>
+    <string name="cd_gallery">Daftar rekaman</string>
+    <string name="cd_settings">Pengaturan rekaman</string>
+    <string name="cd_fullscreen">Mode layar penuh</string>
+    <string name="cd_exit_fullscreen">Keluar dari layar penuh</string>
+    <string name="hint_url_bar">Ketik URL atau cari…</string>
+    <string name="label_gallery_short">GALERI</string>
+
+    <!-- Floating Control Menu -->
+    <string name="btn_rec">REC</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_fullscreen">FULLSCREEN</string>
+    <string name="btn_pause">PAUSE</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_stop">STOP</string>
+    <string name="cd_floating_menu">Menu kontrol rekaman</string>
+    <string name="cd_expand_menu">Buka menu melayang</string>
+    <string name="cd_collapse_menu">Tutup menu melayang</string>
+
+    <!-- Settings Dialog -->
+    <string name="settings_title">PENGATURAN REKAMAN</string>
+    <string name="settings_resolution">RESOLUSI VIDEO</string>
+    <string name="settings_fps">FRAME RATE (FPS)</string>
+    <string name="settings_bitrate">KUALITAS BITRATE</string>
+    <string name="settings_orientation">ORIENTASI LAYAR SAAT REKAM</string>
+    <string name="settings_countdown">Countdown 3 Detik Sebelum Rekam</string>
+    <string name="settings_countdown_desc">Tampilkan hitung mundur besar sebelum perekaman dimulai</string>
+    <string name="settings_shake_to_stop">Goyangkan HP untuk Stop (Shake to Stop)</string>
+    <string name="settings_shake_to_stop_desc">Goyangkan perangkat 2x cepat untuk menghentikan rekaman</string>
+    <string name="settings_shake_sensitivity">SENSITIVITAS GUNCANGAN</string>
+    <string name="settings_done">SIMPAN &amp; TUTUP</string>
+
+    <!-- Gallery Dialog -->
+    <string name="gallery_title">DAFTAR REKAMAN</string>
+    <string name="gallery_subtitle">FOLDER: MOVIES/BROWSERRECORDER</string>
+    <string name="gallery_empty_title">BELUM ADA REKAMAN</string>
+    <string name="gallery_empty_desc">Tekan tombol REC pada menu melayang untuk mulai merekam layar beserta audio internal.</string>
+    <string name="gallery_play">PUTAR</string>
+    <string name="gallery_share">BAGIKAN</string>
+    <string name="gallery_delete">Hapus</string>
+    <string name="gallery_close">TUTUP</string>
+    <string name="gallery_delete_confirm_title">HAPUS REKAMAN?</string>
+    <string name="gallery_delete_confirm_msg">Video \"%1$s\" akan dihapus secara permanen dari penyimpanan.</string>
+    <string name="gallery_cancel">BATAL</string>
+
+    <!-- Notification & Service -->
+    <string name="notif_channel_name">Perekaman Layar AdnWebRec</string>
+    <string name="notif_channel_desc">Kontrol status perekaman layar dan audio internal</string>
+    <string name="notif_title_recording">AdnWebRec • Sedang Merekam</string>
+    <string name="notif_title_paused">AdnWebRec • Rekaman Dijeda</string>
+    <string name="notif_text_recording">Ketuk untuk kembali ke browser atau gunakan tombol kontrol.</string>
+    <string name="notif_text_paused">Tekan Resume untuk melanjutkan atau Stop untuk menyimpan MP4.</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Messages & Permissions -->
+    <string name="msg_recording_saved">Rekaman tersimpan ke Movies/BrowserRecorder</string>
+    <string name="msg_recording_stopped_shake">Rekaman dihentikan lewat goyangan HP &amp; tersimpan di Galeri</string>
+    <string name="msg_recording_stopped_battery">Baterai kritis: rekaman dihentikan dan disimpan otomatis.</string>
+    <string name="msg_recording_stopped_screen_off">Layar terkunci: rekaman dihentikan dan disimpan otomatis.</string>
+    <string name="msg_recording_error">Gagal merekam: %1$s</string>
+    <string name="msg_audio_permission_required">Izin rekam audio diperlukan untuk menangkap audio internal.</string>
+    <string name="msg_no_video_player">Tidak ada aplikasi pemutar video yang terpasang.</string>
+    <string name="msg_share_chooser">Bagikan video rekaman</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AdnWebRec",
+  "description": "Minimalist Neobrutalism web browser (AdnWR) with live internal-audio screen recording, ghost mode, shake-to-stop, and mini MP4 gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
